@@ -1,0 +1,17 @@
+{
+    "ros.distro": "humble",
+    "python.autoComplete.extraPaths": [
+        "/home/pavetech/crawler_ws/install/cubeeye_camera/local/lib/python3.10/dist-packages",
+        "/home/pavetech/crawler_ws/install/crawler_localization/local/lib/python3.10/dist-packages",
+        "/home/pavetech/crawler_ws/install/crawler_controller/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/pavetech/crawler_ws/install/cubeeye_camera/local/lib/python3.10/dist-packages",
+        "/home/pavetech/crawler_ws/install/crawler_localization/local/lib/python3.10/dist-packages",
+        "/home/pavetech/crawler_ws/install/crawler_controller/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ]
+}

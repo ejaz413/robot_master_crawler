@@ -1,0 +1,14 @@
+prefix=/home/meere/src/cubeeye2.0/thirdparty/target/arm64-jetson_orin_nano-linux-20_04/libffmpeg
+exec_prefix=${prefix}
+libdir=/home/meere/src/cubeeye2.0/thirdparty/target/arm64-jetson_orin_nano-linux-20_04/libffmpeg/lib
+includedir=/home/meere/src/cubeeye2.0/thirdparty/target/arm64-jetson_orin_nano-linux-20_04/libffmpeg/include
+
+Name: libavutil
+Description: FFmpeg utility library
+Version: 56.70.100
+Requires: 
+Requires.private: 
+Conflicts:
+Libs: -L${libdir}  -lavutil 
+Libs.private: -pthread -lm
+Cflags: -I${includedir}
